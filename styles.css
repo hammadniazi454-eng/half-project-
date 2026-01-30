@@ -1,0 +1,428 @@
+:root {
+    --primary-color: #ffffff;
+    --accent-color: #e0e0e0;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-color: #ffffff;
+    --font-heading: 'Cinzel', serif;
+    /* Museum/Classic feel */
+    --font-body: 'Outfit', sans-serif;
+    /* Modern clean feel */
+    --transition-speed: 0.8s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: var(--text-color);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: #e63946;
+    /* Reddish / Pink tone from image */
+    color: #fff;
+    font-size: 12px;
+    padding: 8px 0;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    position: relative;
+    z-index: 101;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.top-bar .top-links {
+    display: flex;
+    gap: 20px;
+}
+
+.top-bar a {
+    color: #fff;
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+
+.top-bar a:hover {
+    opacity: 0.8;
+}
+
+/* Navbar */
+.navbar {
+    position: absolute;
+    /* Changed to absolute so it overlays hero but below top bar visually if we want transparency */
+    top: 40px;
+    /* Below top bar (approx height) */
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    z-index: 100;
+    background: transparent;
+    /* Clean transparent look */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-left ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.nav-left a:hover {
+    color: #e63946;
+}
+
+.logo {
+    font-family: 'Cinzel', serif;
+    font-size: 28px;
+    color: #fff;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    /* Center absolute trick if needed, but flex space-between works well */
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.nav-right {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-right a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: transform 0.3s;
+}
+
+.nav-right a:hover {
+    transform: scale(1.1);
+    color: #e63946;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    margin-top: 0;
+    /* Clear margin */
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out, transform 8s linear;
+    transform: scale(1.1);
+}
+
+.slide.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* ... (Omitted intermediate styles for brevity if not changing, but tool needs chunks. 
+   I will focus on the specific blocks I'm changing to avoid re-writing the whole file if possible, 
+   but MultiReplace is better for scattered changes. 
+   Actually, I used replace_file_content which is for single block. 
+   I'll restart this tool call to use MultiReplace or just replace the chunks I need.)
+   Wait, the prompt says "Slowing down animations...".
+   I will use replace_file_content for the slide class first.
+*/
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5));
+}
+
+/* Hero Content */
+.hero-content {
+    position: absolute;
+    top: 55%;
+    /* Slightly lower to clear nav */
+    left: 100px;
+    transform: translateY(-50%);
+    z-index: 10;
+    max-width: 650px;
+}
+
+.hero-title {
+    font-family: var(--font-heading);
+    /* Or a custom display font */
+    font-weight: 300;
+    font-size: 4rem;
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInUp 1s ease forwards 0.5s;
+}
+
+.hero-title .line-1,
+.hero-title .line-2 {
+    display: block;
+}
+
+.hero-title .line-2 {
+    margin-left: 2rem;
+    /* Indent slightly for artistic feel */
+    font-weight: 400;
+}
+
+.hero-description {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 3rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards 0.8s;
+    max-width: 450px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards 1.2s;
+}
+
+.btn-primary {
+    padding: 15px 40px;
+    background: #e63946;
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #e63946;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background: transparent;
+    color: #e63946;
+}
+
+.btn-secondary {
+    padding: 15px 40px;
+    background: transparent;
+    color: #fff;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+.cta-btn:hover {
+    border-bottom: 1px solid #fff;
+    letter-spacing: 3px;
+}
+
+/* Scroll Button */
+.scroll-btn-container {
+    position: absolute;
+    right: 5%;
+    bottom: 50px;
+    /* Standardizing position */
+    z-index: 20;
+    cursor: pointer;
+}
+
+.scroll-circle {
+    width: 120px;
+    height: 120px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.scroll-inner-text {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    pointer-events: none;
+    font-weight: 500;
+}
+
+.scroll-text-svg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.liquid-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, #00ffff, #ff00ff, #ffff00);
+    transform: translate(-50%, -50%) scale(0);
+    border-radius: 50%;
+    filter: blur(30px);
+    transition: transform 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    opacity: 0.6;
+    z-index: 0;
+}
+
+.scroll-circle:hover .liquid-bg {
+    transform: translate(-50%, -50%) scale(1);
+    animation: liquidMove 3s infinite linear;
+}
+
+.scroll-circle:hover {
+    border-color: rgba(255, 255, 255, 0.8);
+    transform: scale(1.1);
+}
+
+@keyframes liquidMove {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(1.1);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg) scale(1.1);
+    }
+}
+
+/* Slider Nav */
+.slider-nav {
+    position: absolute;
+    bottom: 50px;
+    right: 50px;
+    display: flex;
+    gap: 15px;
+    z-index: 20;
+}
+
+.nav-arrow {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav-arrow:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsiveness */
+@media (max-width: 1024px) {
+
+    .nav-left,
+    .nav-links-right {
+        display: none;
+        /* Simplify nav for smaller screens or add mobile menu later */
+    }
+
+    .brand-center {
+        position: static;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .hero-content {
+        left: 5%;
+        width: 90%;
+    }
+
+    .scroll-btn-container {
+        display: none;
+        /* Hide interactive scroll btn on tablets/mobile to save space */
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-description {
+        font-size: 0.9rem;
+    }
+}
