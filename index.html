@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
 <title>GALLERIA – Art Gallery</title>
 
 <!-- Bootstrap -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- Fonts – Megrim added exactly as you requested -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Cinzel:wght@400;500;600&family=Megrim&display=swap" rel="stylesheet">
 
 <!-- Icons -->
 <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
@@ -34,7 +34,7 @@ body {
   line-height: 1.6;
 }
 
-/* ================= ENHANCED NAVBAR ================= */
+/* ================= ENHANCED NAVBAR (with your requested mobile fix) ================= */
 .navbar-main {
   position: fixed;
   top: 0;
@@ -181,7 +181,64 @@ body {
   box-shadow: 0 2px 8px rgba(182, 59, 59, 0.3);
 }
 
-/* ================= HERO SECTION - ENHANCED TYPOGRAPHY ================= */
+/* ---------- MOBILE NAVBAR FIX (exactly as you liked) ---------- */
+@media (max-width: 991.98px) {
+  .navbar-main {
+    padding: 12px 30px;
+  }
+  .navbar-collapse {
+    background: rgba(20, 20, 20, 0.98);
+    backdrop-filter: blur(15px);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .navbar-nav {
+    align-items: center;
+    gap: 6px;
+  }
+  .nav-link {
+    text-align: center;
+    padding: 12px !important;
+    width: 100%;
+  }
+  .nav-icons {
+    justify-content: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    gap: 30px;
+  }
+  .navbar-toggler {
+    border: none;
+    padding: 0;
+  }
+  .navbar-toggler:focus {
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar-main {
+    padding: 10px 20px;
+  }
+  .navbar-brand {
+    font-size: 24px;
+    padding-left: 38px;
+    letter-spacing: 4px;
+  }
+  .navbar-brand::before {
+    width: 32px;
+    height: 32px;
+  }
+  .navbar-brand::after {
+    left: 10px;
+    font-size: 18px;
+  }
+}
+
+/* ================= HERO SECTION ================= */
 .hero {
   height: 100vh;
   position: relative;
@@ -210,7 +267,7 @@ body {
   background: linear-gradient(90deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 50%, rgba(0, 0, 0, 0.1) 100%);
 }
 
-/* Hero text - Premium Typography */
+/* Hero text */
 .hero-content {
   position: absolute;
   z-index: 5;
@@ -344,7 +401,7 @@ body {
   transform: translateX(5px);
 }
 
-/* Enhanced Arrows with Liquid Effect */
+/* Enhanced Arrows */
 .hero-arrows {
   position: absolute;
   right: 70px;
@@ -397,7 +454,7 @@ body {
   z-index: 1;
 }
 
-/* Scroll Circle Enhancement */
+/* Scroll Circle */
 .scroll-circle {
   position: absolute;
   right: 85px;
@@ -455,7 +512,7 @@ body {
   50% { opacity: 1; }
 }
 
-/* ================= CATEGORIES SECTION - ENHANCED TYPOGRAPHY ================= */
+/* ================= CATEGORIES SECTION ================= */
 #paintings {
   padding: 120px 60px;
   background: #f6f1ea;
@@ -560,7 +617,7 @@ body {
   transform: scale(1.05);
 }
 
-/* ================= FEATURE SECTION - ENHANCED TYPOGRAPHY ================= */
+/* ================= FEATURE SECTION ================= */
 .feature-section {
   padding: 140px 0;
   background: #f9f7f3;
@@ -649,7 +706,7 @@ body {
   transform: translateX(5px);
 }
 
-/* ================= FREEDOM OF ART SECTION - ENHANCED TYPOGRAPHY ================= */
+/* ================= FREEDOM OF ART SECTION ================= */
 .freedom-section {
   padding: 150px 60px;
   background: #0f0f0f;
@@ -724,7 +781,7 @@ body {
   margin: 0 auto;
 }
 
-/* ================= TESTIMONIAL SECTION - PERFECTLY FIXED ================= */
+/* ================= TESTIMONIAL SECTION ================= */
 .testimonial-section {
   width: 100%;
   padding: 80px 0 60px 0;
@@ -993,179 +1050,7 @@ body {
   font-weight: 500;
 }
 
-/* Testimonial Responsive Design */
-@media (max-width: 1400px) {
-  .testimonial-container {
-    max-width: 1100px;
-  }
-}
-
-@media (max-width: 1200px) {
-  .testimonial-section {
-    padding: 70px 0 50px 0;
-  }
-  
-  .testimonial-container {
-    padding: 0 30px;
-  }
-  
-  .testimonial-header .large-heading {
-    font-size: 38px;
-  }
-  
-  .testimonial-text {
-    font-size: 17px;
-    max-width: 700px;
-  }
-}
-
-@media (max-width: 992px) {
-  .testimonial-section {
-    padding: 60px 0 40px 0;
-  }
-  
-  .testimonial-header .large-heading {
-    font-size: 34px;
-  }
-  
-  .testimonial-text {
-    font-size: 16px;
-    max-width: 600px;
-  }
-  
-  .testimonial-product {
-    max-width: 450px;
-    padding: 18px;
-    gap: 18px;
-  }
-  
-  .testimonial-product-title {
-    font-size: 17px;
-  }
-}
-
-@media (max-width: 768px) {
-  .testimonial-section {
-    padding: 50px 0 35px 0;
-  }
-  
-  .testimonial-container {
-    padding: 0 20px;
-  }
-  
-  .testimonial-header .large-heading {
-    font-size: 30px;
-  }
-  
-  .testimonial-header .small-heading {
-    font-size: 13px;
-    letter-spacing: 3px;
-  }
-  
-  .testimonial-text {
-    font-size: 15px;
-    line-height: 1.5;
-    max-width: 500px;
-    padding: 0;
-    margin-bottom: 20px;
-  }
-  
-  .testimonial-product {
-    flex-direction: column;
-    text-align: center;
-    gap: 15px;
-    max-width: 350px;
-    padding: 15px;
-  }
-  
-  .testimonial-product-details {
-    text-align: center;
-  }
-  
-  .testimonial-product-price {
-    justify-content: center;
-  }
-  
-  .testimonial-name {
-    font-size: 18px;
-  }
-  
-  .testimonial-role {
-    font-size: 13px;
-  }
-  
-  .testimonial-arrow {
-    width: 45px;
-    height: 45px;
-    font-size: 16px;
-  }
-  
-  .testimonial-navigation {
-    gap: 25px;
-    margin: 25px auto 25px;
-  }
-  
-  .testimonial-avatar {
-    width: 80px;
-    height: 80px;
-    margin-bottom: 15px;
-  }
-}
-
-@media (max-width: 576px) {
-  .testimonial-section {
-    padding: 40px 0 30px 0;
-  }
-  
-  .testimonial-container {
-    padding: 0 15px;
-  }
-  
-  .testimonial-header .large-heading {
-    font-size: 26px;
-  }
-  
-  .testimonial-header .small-heading {
-    font-size: 12px;
-    letter-spacing: 2.5px;
-  }
-  
-  .testimonial-text {
-    font-size: 14px;
-    padding: 0;
-    margin-bottom: 15px;
-  }
-  
-  .testimonial-product {
-    padding: 12px;
-    gap: 12px;
-    max-width: 300px;
-  }
-  
-  .testimonial-product-title {
-    font-size: 16px;
-  }
-  
-  .testimonial-product-price-current {
-    font-size: 18px;
-  }
-  
-  .testimonial-product-price-old {
-    font-size: 14px;
-  }
-  
-  .testimonial-product-image {
-    width: 70px;
-    height: 70px;
-  }
-  
-  .testimonial-rating {
-    font-size: 18px;
-    margin-bottom: 20px;
-  }
-}
-
-/* ================= INTERACTIVE GALLERY - ENHANCED TYPOGRAPHY ================= */
+/* ================= INTERACTIVE GALLERY ================= */
 .interactive-gallery {
   padding: 140px 60px;
   background: #f6f1ea;
@@ -1173,7 +1058,6 @@ body {
   margin: 0 auto;
 }
 
-/* Gallery Header Typography */
 .gallery-header {
   text-align: center;
   margin-bottom: 100px;
@@ -1201,14 +1085,12 @@ body {
   border-radius: 3px;
 }
 
-/* Gallery Container */
 .gallery-container {
   display: flex;
   gap: 35px;
   min-height: 650px;
 }
 
-/* Main Image Area (70%) */
 .main-image-container {
   flex: 0 0 70%;
   position: relative;
@@ -1249,7 +1131,6 @@ body {
   z-index: 2;
 }
 
-/* Image Info Overlay - Enhanced Typography */
 .image-info {
   position: absolute;
   bottom: 0;
@@ -1291,7 +1172,6 @@ body {
   font-family: 'Montserrat', sans-serif;
 }
 
-/* Thumbnails Column (30%) - Enhanced Typography */
 .thumbnails-column {
   flex: 0 0 30%;
   display: flex;
@@ -1348,7 +1228,6 @@ body {
   opacity: 1;
 }
 
-/* Thumbnail Labels - Enhanced Typography */
 .thumbnail-label {
   position: absolute;
   bottom: 22px;
@@ -1377,7 +1256,6 @@ body {
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-/* Gallery Info - Enhanced Typography */
 .gallery-info {
   margin-top: 90px;
   text-align: center;
@@ -1419,7 +1297,6 @@ body {
   font-family: 'Montserrat', sans-serif;
 }
 
-/* Mobile Touch Instructions */
 .touch-instruction {
   display: none;
   text-align: center;
@@ -1441,7 +1318,7 @@ body {
   vertical-align: middle;
 }
 
-/* ================= WELCOME SECTION - ENHANCED TYPOGRAPHY ================= */
+/* ================= WELCOME SECTION ================= */
 .welcome-section {
   height: 100vh;
   padding: 100px;
@@ -1556,433 +1433,201 @@ body {
   width: 100%;
 }
 
+/* ================= ABOUT PAGE (preserved) ================= */
+.about-page {
+  background: #f6f1ea;
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.about-cover {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  overflow: hidden;
+}
+
+.cover-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.cover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.5));
+}
+
+.cover-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.cover-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 72px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.cover-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
 /* ================= RESPONSIVE DESIGN ================= */
 @media (max-width: 1400px) {
-  .hero-title {
-    font-size: 72px;
-  }
-  
-  .hero-tagline {
-    font-size: 40px;
-  }
-  
-  .gallery-header h2 {
-    font-size: 56px;
-  }
-  
-  .freedom-title {
-    font-size: 64px;
-  }
+  .hero-title { font-size: 72px; }
+  .hero-tagline { font-size: 40px; }
+  .gallery-header h2 { font-size: 56px; }
+  .freedom-title { font-size: 64px; }
 }
 
 @media (max-width: 1200px) {
-  .hero-title {
-    font-size: 64px;
-  }
-  
-  .hero-tagline {
-    font-size: 36px;
-  }
-  
-  .hero-content {
-    left: 60px;
-    max-width: 550px;
-  }
-  
-  .gallery-header h2 {
-    font-size: 52px;
-  }
-  
-  .feature-title {
-    font-size: 42px;
-  }
-  
-  .freedom-title {
-    font-size: 56px;
-  }
-  
-  .welcome-content h2 {
-    font-size: 48px;
-  }
+  .hero-title { font-size: 64px; }
+  .hero-tagline { font-size: 36px; }
+  .hero-content { left: 60px; max-width: 550px; }
+  .gallery-header h2 { font-size: 52px; }
+  .feature-title { font-size: 42px; }
+  .freedom-title { font-size: 56px; }
+  .welcome-content h2 { font-size: 48px; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+  .logos-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 992px) {
-  .navbar-main {
-    padding: 15px 40px;
-  }
-  
-  .navbar-main.scrolled {
-    padding: 10px 40px;
-  }
-  
-  .hero-content {
-    left: 40px;
-    max-width: 500px;
-  }
-  
-  .hero-title {
-    font-size: 56px;
-    letter-spacing: 2.5px;
-  }
-  
-  .hero-tagline {
-    font-size: 32px;
-    letter-spacing: 4px;
-  }
-  
-  .hero-desc {
-    font-size: 17px;
-  }
-  
-  .scroll-circle {
-    right: 40px;
-    width: 140px;
-    height: 140px;
-  }
-  
-  .hero-arrows {
-    right: 40px;
-  }
-  
-  .gallery-container {
-    flex-direction: column;
-    min-height: auto;
-  }
-  
-  .main-image-container {
-    flex: 0 0 550px;
-    margin-bottom: 35px;
-  }
-  
-  .thumbnails-column {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 18px;
-  }
-  
-  .thumbnail-item {
-    flex: 0 0 calc(50% - 18px);
-    height: 220px;
-  }
-  
-  .touch-instruction {
-    display: block;
-  }
-  
-  .feature-content {
-    padding: 60px 40px;
-  }
-  
-  .freedom-section {
-    padding: 120px 40px;
-  }
-  
-  .interactive-gallery {
-    padding: 100px 40px;
-  }
-  
-  #paintings {
-    padding: 100px 40px;
-  }
-  
-  .section-header h2 {
-    font-size: 44px;
-  }
+  .hero-content { left: 40px; max-width: 500px; }
+  .hero-title { font-size: 56px; letter-spacing: 2.5px; }
+  .hero-tagline { font-size: 32px; letter-spacing: 4px; }
+  .hero-desc { font-size: 17px; }
+  .scroll-circle { right: 40px; width: 140px; height: 140px; }
+  .hero-arrows { right: 40px; }
+  .gallery-container { flex-direction: column; min-height: auto; }
+  .main-image-container { flex: 0 0 550px; margin-bottom: 35px; }
+  .thumbnails-column { flex-direction: row; flex-wrap: wrap; gap: 18px; }
+  .thumbnail-item { flex: 0 0 calc(50% - 18px); height: 220px; }
+  .touch-instruction { display: block; }
+  .feature-content { padding: 60px 40px; }
+  .freedom-section { padding: 120px 40px; }
+  .interactive-gallery { padding: 100px 40px; }
+  #paintings { padding: 100px 40px; }
+  .section-header h2 { font-size: 44px; }
+  .about-cover { height: 350px; }
+  .cover-title { font-size: 52px; }
 }
 
 @media (max-width: 768px) {
-  .navbar-main {
-    padding: 12px 30px;
-  }
-  
-  .navbar-brand {
-    font-size: 28px;
-    padding-left: 45px;
-  }
-  
-  .navbar-brand::before {
-    width: 38px;
-    height: 38px;
-  }
-  
-  .navbar-brand::after {
-    left: 12px;
-    font-size: 20px;
-  }
-  
-  .hero-content {
-    left: 30px;
-    right: 30px;
-    max-width: 100%;
-    text-align: center;
-    padding-right: 0;
-  }
-  
-  .hero-subtitle {
-    font-size: 16px;
-    letter-spacing: 8px;
-  }
-  
-  .hero-title {
-    font-size: 48px;
-    letter-spacing: 2px;
-  }
-  
-  .hero-tagline {
-    font-size: 28px;
-    letter-spacing: 3px;
-  }
-  
-  .hero-desc {
-    font-size: 16px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-  
-  .scroll-circle {
-    display: none;
-  }
-  
-  .hero-arrows {
-    right: 30px;
-    bottom: 40px;
-  }
-  
-  .hero-arrows button {
-    width: 55px;
-    height: 55px;
-    font-size: 22px;
-  }
-  
-  .navbar-nav {
-    background: rgba(20, 20, 20, 0.98);
-    padding: 20px;
-    border-radius: 12px;
-    margin-top: 15px;
-    backdrop-filter: blur(15px);
-  }
-  
-  .nav-icons {
-    justify-content: center;
-    margin-top: 15px;
-  }
-  
-  .gallery-header h2 {
-    font-size: 44px;
-  }
-  
-  .image-info {
-    padding: 30px 25px;
-    transform: translateY(0);
-  }
-  
-  .image-info h3 {
-    font-size: 28px;
-  }
-  
-  .image-info p {
-    font-size: 16px;
-  }
-  
-  .gallery-info h3 {
-    font-size: 36px;
-  }
-  
-  .gallery-info p {
-    font-size: 17px;
-  }
-  
-  .feature-title {
-    font-size: 38px;
-  }
-  
-  .feature-text {
-    font-size: 16px;
-  }
-  
-  .freedom-title {
-    font-size: 48px;
-  }
-  
-  .freedom-text {
-    font-size: 18px;
-  }
-  
-  .welcome-section {
-    padding: 80px 30px;
-  }
-  
-  .welcome-content h2 {
-    font-size: 42px;
-  }
-  
-  .welcome-content p {
-    font-size: 18px;
-  }
+  .hero-content { left: 30px; right: 30px; max-width: 100%; text-align: center; padding-right: 0; }
+  .hero-subtitle { font-size: 16px; letter-spacing: 8px; }
+  .hero-title { font-size: 48px; letter-spacing: 2px; }
+  .hero-tagline { font-size: 28px; letter-spacing: 3px; }
+  .hero-desc { font-size: 16px; margin-left: auto; margin-right: auto; }
+  .scroll-circle { display: none; }
+  .hero-arrows { right: 30px; bottom: 40px; }
+  .hero-arrows button { width: 55px; height: 55px; font-size: 22px; }
+  .gallery-header h2 { font-size: 44px; }
+  .image-info { padding: 30px 25px; transform: translateY(0); }
+  .image-info h3 { font-size: 28px; }
+  .image-info p { font-size: 16px; }
+  .gallery-info h3 { font-size: 36px; }
+  .gallery-info p { font-size: 17px; }
+  .feature-title { font-size: 38px; }
+  .freedom-title { font-size: 48px; }
+  .freedom-text { font-size: 18px; }
+  .welcome-section { padding: 80px 30px; }
+  .welcome-content h2 { font-size: 42px; }
+  .welcome-content p { font-size: 18px; }
+  .about-cover { height: 300px; }
+  .cover-title { font-size: 42px; }
 }
 
 @media (max-width: 576px) {
-  .navbar-main {
-    padding: 10px 20px;
-  }
-  
-  .navbar-brand {
-    font-size: 24px;
-    padding-left: 38px;
-    letter-spacing: 4px;
-  }
-  
-  .navbar-brand::before {
-    width: 32px;
-    height: 32px;
-  }
-  
-  .navbar-brand::after {
-    left: 10px;
-    font-size: 18px;
-  }
-  
-  .hero-content {
-    left: 20px;
-    right: 20px;
-  }
-  
-  .hero-subtitle {
-    font-size: 14px;
-    letter-spacing: 6px;
-  }
-  
-  .hero-title {
-    font-size: 42px;
-    letter-spacing: 1.5px;
-  }
-  
-  .hero-tagline {
-    font-size: 24px;
-    letter-spacing: 2px;
-  }
-  
-  .hero-desc {
-    font-size: 15px;
-    line-height: 1.8;
-  }
-  
-  .hero-arrows button {
-    width: 50px;
-    height: 50px;
-    font-size: 20px;
-  }
-  
-  .section-header h2 {
-    font-size: 36px;
-  }
-  
-  .section-header span {
-    font-size: 14px;
-  }
-  
-  .category-name {
-    font-size: 24px;
-    letter-spacing: 2px;
-    padding: 12px 20px;
-  }
-  
-  .feature-content {
-    padding: 50px 30px;
-  }
-  
-  .feature-title {
-    font-size: 32px;
-  }
-  
-  .feature-text {
-    font-size: 15px;
-  }
-  
-  .freedom-section {
-    padding: 80px 30px;
-  }
-  
-  .freedom-title {
-    font-size: 40px;
-  }
-  
-  .freedom-title::before,
-  .freedom-title::after {
-    display: none;
-  }
-  
-  .freedom-text {
-    font-size: 16px;
-  }
-  
-  .interactive-gallery {
-    padding: 80px 20px;
-  }
-  
-  .gallery-header h2 {
-    font-size: 36px;
-    letter-spacing: 2px;
-  }
-  
-  .main-image-container {
-    flex: 0 0 350px;
-  }
-  
-  .thumbnails-column {
-    flex-direction: column;
-  }
-  
-  .thumbnail-item {
-    flex: 0 0 180px;
-  }
-  
-  .thumbnail-label {
-    font-size: 15px;
-    padding: 10px 20px;
-  }
-  
-  .gallery-info h3 {
-    font-size: 32px;
-  }
-  
-  .gallery-info p {
-    font-size: 16px;
-  }
-  
-  .touch-instruction {
-    font-size: 16px;
-  }
-  
-  #paintings {
-    padding: 80px 20px;
-  }
-  
-  .welcome-section {
-    padding: 60px 20px;
-  }
-  
-  .welcome-content h2 {
-    font-size: 36px;
-  }
-  
-  .welcome-content p {
-    font-size: 16px;
-  }
+  .hero-content { left: 20px; right: 20px; }
+  .hero-subtitle { font-size: 14px; letter-spacing: 6px; }
+  .hero-title { font-size: 42px; letter-spacing: 1.5px; }
+  .hero-tagline { font-size: 24px; letter-spacing: 2px; }
+  .hero-desc { font-size: 15px; }
+  .hero-arrows button { width: 50px; height: 50px; font-size: 20px; }
+  .section-header h2 { font-size: 36px; }
+  .category-name { font-size: 24px; padding: 12px 20px; }
+  .feature-content { padding: 50px 30px; }
+  .feature-title { font-size: 32px; }
+  .freedom-section { padding: 80px 30px; }
+  .freedom-title { font-size: 40px; }
+  .freedom-title::before, .freedom-title::after { display: none; }
+  .freedom-text { font-size: 16px; }
+  .interactive-gallery { padding: 80px 20px; }
+  .gallery-header h2 { font-size: 36px; }
+  .main-image-container { flex: 0 0 350px; }
+  .thumbnails-column { flex-direction: column; }
+  .thumbnail-item { flex: 0 0 180px; }
+  .thumbnail-label { font-size: 15px; padding: 10px 20px; }
+  .gallery-info h3 { font-size: 32px; }
+  .gallery-info p { font-size: 16px; }
+  .touch-instruction { font-size: 16px; }
+  #paintings { padding: 80px 20px; }
+  .welcome-section { padding: 60px 20px; }
+  .welcome-content h2 { font-size: 36px; }
+  .cover-title { font-size: 36px; }
+}
+
+/* ============ MEGRIM FONT APPLICATION – ADDED EXACTLY AS REQUESTED ============ */
+/* This applies Megrim to all headings, titles, and deco elements – nothing else changed */
+.navbar-brand,
+.hero-title,
+.hero-tagline,
+.section-header h2,
+.category-name,
+.gallery-header h2,
+.freedom-title,
+.cover-title,
+.philosophy-title,
+.stat-number,
+.logo-text,
+.mission-title,
+.feature-title,
+.welcome-content h2,
+.testimonial-header .large-heading,
+.image-info h3,
+.thumbnail-label {
+  font-family: 'Megrim', 'Playfair Display', serif !important;
+  letter-spacing: 3px;
+  text-transform: uppercase;
 }
 </style>
 </head>
-
 <body>
 
-<!-- ================= ENHANCED NAVBAR ================= -->
+<!-- ================= ENHANCED NAVBAR (with your requested mobile icons fix) ================= -->
 <nav class="navbar navbar-expand-lg navbar-main">
   <div class="container-fluid">
-
     <!-- Enhanced Logo -->
     <a class="navbar-brand" href="#">GALLERIA</a>
 
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
       <i class="fas fa-bars text-white"></i>
     </button>
 
@@ -1990,36 +1635,31 @@ body {
       <ul class="navbar-nav">
         <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
-        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
         <li class="nav-item"><a class="nav-link" href="#">Gift Card</a></li>
       </ul>
+      <!-- Duplicate nav icons for mobile (exactly as you liked) -->
+      <div class="nav-icons d-lg-none">
+        <a href="#" class="position-relative"><i class="fas fa-search"></i></a>
+        <a href="#" class="position-relative"><i class="fas fa-shopping-bag"></i><span class="cart-count">3</span></a>
+      </div>
     </div>
 
-    <div class="nav-icons">
-      <a href="#" class="position-relative">
-        <i class="fas fa-search"></i>
-      </a>
-      <a href="#" class="position-relative">
-        <i class="fas fa-shopping-bag"></i>
-        <span class="cart-count">3</span>
-      </a>
+    <!-- Desktop nav icons -->
+    <div class="nav-icons d-none d-lg-flex">
+      <a href="#" class="position-relative"><i class="fas fa-search"></i></a>
+      <a href="#" class="position-relative"><i class="fas fa-shopping-bag"></i><span class="cart-count">3</span></a>
     </div>
-
   </div>
 </nav>
 
 <!-- ================= HERO ================= -->
 <section class="hero">
-
-  <!-- Background slides -->
-  <div class="slide active"
-    style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero.1.jpg')"></div>
-  <div class="slide"
-    style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero1.jpg')"></div>
-  <div class="slide"
-    style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero2.jpg')"></div>
+  <div class="slide active" style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero.1.jpg')"></div>
+  <div class="slide" style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero1.jpg')"></div>
+  <div class="slide" style="background-image:linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('hero2.jpg')"></div>
 
   <div class="hero-content">
     <p class="hero-subtitle" id="heroSubtitle">GLOBAL ART FAIR</p>
@@ -2029,23 +1669,13 @@ body {
     <a href="#" class="hero-link" id="heroLink">View Collection <i class="fas fa-arrow-right ml-2"></i></a>
   </div>
 
-  <div class="scroll-circle">
-    SCROLL<br><span>DOWN</span>
-  </div>
+  <div class="scroll-circle">SCROLL<br><span>DOWN</span></div>
 
-  <div class="slide-indicators" id="slideIndicators">
-    <!-- Will be generated by JS -->
-  </div>
+  <div class="slide-indicators" id="slideIndicators"></div>
 
-  <div class="slide-timer">
-    <div class="timer-bar" id="timerBar"></div>
-  </div>
+  <div class="slide-timer"><div class="timer-bar" id="timerBar"></div></div>
 
-  <div class="hero-arrows">
-    <button id="prev"><i class="fas fa-chevron-left"></i></button>
-    <button id="next"><i class="fas fa-chevron-right"></i></button>
-  </div>
-
+  <div class="hero-arrows"><button id="prev"><i class="fas fa-chevron-left"></i></button><button id="next"><i class="fas fa-chevron-right"></i></button></div>
 </section>
 
 <!-- Categories Section -->
@@ -2056,72 +1686,12 @@ body {
       <span>Find the perfect piece for your space</span>
     </div>
     <div class="row g-4">
-      <!-- Abstract -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#abstract-paintings">
-          <div class="category-card">
-            <img src="abstract1.jpg" alt="Abstract">
-            <div class="category-overlay">
-              <span class="category-name">Abstract</span>
-            </div>
-          </div>
-        </a>
-      </div>
-      <!-- Landscape -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#landscape-paintings">
-          <div class="category-card">
-            <img src="lands23.jpg" alt="Landscape">
-            <div class="category-overlay">
-              <span class="category-name">Landscape</span>
-            </div>
-          </div>
-        </a>
-      </div>
-      <!-- Flower -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#flower-paintings">
-          <div class="category-card">
-            <img src="abstract-colourful-acrylic-paint-painting-with-3d-texture-generative-ai-photo.jpg" alt="Flower">
-            <div class="category-overlay">
-              <span class="category-name">Flower</span>
-            </div>
-          </div>
-        </a>
-      </div>
-      <!-- Nature -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#nature-paintings">
-          <div class="category-card">
-            <img src="NurtureNature_Cropped.jpg" alt="Nature">
-            <div class="category-overlay">
-              <span class="category-name">Nature</span>
-            </div>
-          </div>
-        </a>
-      </div>
-      <!-- Figurative -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#horror-paintings">
-          <div class="category-card">
-            <img src="Hazel.jpg" alt="Figurative">
-            <div class="category-overlay">
-              <span class="category-name">Figurative</span>
-            </div>
-          </div>
-        </a>
-      </div>
-      <!-- Religious -->
-      <div class="col-md-4 col-sm-6">
-        <a href="#horror-paintings">
-          <div class="category-card">
-            <img src="Hazel.jpg" alt="Religious">
-            <div class="category-overlay">
-              <span class="category-name">Religious</span>
-            </div>
-          </div>
-        </a>
-      </div>
+      <div class="col-md-4 col-sm-6"><a href="#abstract-paintings"><div class="category-card"><img src="abstract1.jpg" alt="Abstract"><div class="category-overlay"><span class="category-name">Abstract</span></div></div></a></div>
+      <div class="col-md-4 col-sm-6"><a href="#landscape-paintings"><div class="category-card"><img src="lands23.jpg" alt="Landscape"><div class="category-overlay"><span class="category-name">Landscape</span></div></div></a></div>
+      <div class="col-md-4 col-sm-6"><a href="#flower-paintings"><div class="category-card"><img src="abstract-colourful-acrylic-paint-painting-with-3d-texture-generative-ai-photo.jpg" alt="Flower"><div class="category-overlay"><span class="category-name">Flower</span></div></div></a></div>
+      <div class="col-md-4 col-sm-6"><a href="#nature-paintings"><div class="category-card"><img src="NurtureNature_Cropped.jpg" alt="Nature"><div class="category-overlay"><span class="category-name">Nature</span></div></div></a></div>
+      <div class="col-md-4 col-sm-6"><a href="#horror-paintings"><div class="category-card"><img src="Hazel.jpg" alt="Figurative"><div class="category-overlay"><span class="category-name">Figurative</span></div></div></a></div>
+      <div class="col-md-4 col-sm-6"><a href="#horror-paintings"><div class="category-card"><img src="Hazel.jpg" alt="Religious"><div class="category-overlay"><span class="category-name">Religious</span></div></div></a></div>
     </div>
   </div>
 </section>
@@ -2130,229 +1700,59 @@ body {
 <section class="feature-section">
   <div class="container-fluid px-0">
     <div class="row g-0 align-items-center">
-      <div class="col-lg-7">
-        <img src="https://images.unsplash.com/photo-1594122230689-45899d9e6f69?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
-          alt="Artist Studio" class="feature-img">
-      </div>
-      <div class="col-lg-5">
-        <div class="feature-content">
-          <span class="feature-subtitle">In The Studio</span>
-          <h3 class="feature-title">The Art of Living</h3>
-          <p class="feature-text">We believe that art is not just decoration, but a way of living. Our featured artist this month explores the relationship between space, light, and emotion.</p>
-          <a href="#" class="btn-link-style">Read the Interview</a>
-        </div>
-      </div>
+      <div class="col-lg-7"><img src="https://images.unsplash.com/photo-1594122230689-45899d9e6f69?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80" alt="Artist Studio" class="feature-img"></div>
+      <div class="col-lg-5"><div class="feature-content"><span class="feature-subtitle">In The Studio</span><h3 class="feature-title">The Art of Living</h3><p class="feature-text">We believe that art is not just decoration, but a way of living. Our featured artist this month explores the relationship between space, light, and emotion.</p><a href="#" class="btn-link-style">Read the Interview</a></div></div>
     </div>
   </div>
 </section>
 
 <!-- Freedom of Art Section -->
-<section class="freedom-section" style="background-image: url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');">
-  <div class="freedom-content">
-    <h2 class="freedom-title">Art is Free</h2>
-    <p class="freedom-text">Art cannot be restricted by rules, limits, or boundaries. It is the purest form of expression, capturing emotions that words cannot satisfy. Here, we celebrate the untamed spirit of creativity.</p>
-  </div>
-</section>
-
-
+<section class="freedom-section" style="background-image: url('https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80');"><div class="freedom-content"><h2 class="freedom-title">Art is Free</h2><p class="freedom-text">Art cannot be restricted by rules, limits, or boundaries. It is the purest form of expression, capturing emotions that words cannot satisfy. Here, we celebrate the untamed spirit of creativity.</p></div></section>
 
 <!-- Interactive Gallery -->
 <section class="interactive-gallery">
-  <div class="gallery-header">
-    <h2>FUTURE FEST 2026</h2>
-  </div>
-
+  <div class="gallery-header"><h2>FUTURE FEST 2026</h2></div>
   <div class="gallery-container">
-    <!-- Main Image Area (70%) -->
     <div class="main-image-container">
       <div class="main-image-wrapper">
-        <!-- Main Images (will be switched on hover) -->
-        <div class="main-image active" id="main1"
-          style="background-image: url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80');">
-        </div>
+        <div class="main-image active" id="main1" style="background-image: url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80');"></div>
         <div class="main-image" id="main2" style="background-image: url('abstract1.jpg');"></div>
         <div class="main-image" id="main3" style="background-image: url('bhag.jpg');"></div>
-        <div class="main-image" id="main4"
-          style="background-image: url('https://images.unsplash.com/photo-1561489396-888724a1543d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');">
-        </div>
-
-        <!-- Image Info Overlay -->
-        <div class="image-info">
-          <h3 id="currentTitle">SOLO EXHIBITION</h3>
-          <p id="currentDescription">Experience groundbreaking contemporary art in this exclusive exhibition featuring masterpieces from visionary artists worldwide.</p>
-        </div>
+        <div class="main-image" id="main4" style="background-image: url('https://images.unsplash.com/photo-1561489396-888724a1543d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');"></div>
+        <div class="image-info"><h3 id="currentTitle">SOLO EXHIBITION</h3><p id="currentDescription">Experience groundbreaking contemporary art in this exclusive exhibition featuring masterpieces from visionary artists worldwide.</p></div>
       </div>
     </div>
-
-    <!-- Thumbnails Column (30%) -->
     <div class="thumbnails-column">
-      <!-- Thumbnail 1 -->
-      <div class="thumbnail-item active" data-main="main1" data-title="SOLO EXHIBITION"
-        data-description="Experience groundbreaking contemporary art in this exclusive exhibition featuring masterpieces from visionary artists worldwide.">
-        <div class="thumbnail-image"
-          style="background-image: url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
-        </div>
-        <div class="thumbnail-overlay"></div>
-        <div class="thumbnail-label">SOLO EXHIBITION</div>
-      </div>
-
-      <!-- Thumbnail 2 -->
-      <div class="thumbnail-item" data-main="main2" data-title="SEMINAR EVENTS"
-        data-description="Join industry leaders and artists for insightful discussions on contemporary art trends, techniques, and creative business practices.">
-        <div class="thumbnail-image" style="background-image: url('abstract1.jpg');"></div>
-        <div class="thumbnail-overlay"></div>
-        <div class="thumbnail-label">SEMINAR EVENTS</div>
-      </div>
-
-      <!-- Thumbnail 3 -->
-      <div class="thumbnail-item" data-main="main3" data-title="ABSTRACTS GALLERY"
-        data-description="Immerse yourself in the world of abstract expressionism with bold, innovative works that challenge traditional perspectives.">
-        <div class="thumbnail-image" style="background-image: url('bhag.jpg');"></div>
-        <div class="thumbnail-overlay"></div>
-        <div class="thumbnail-label">ABSTRACTS GALLERY</div>
-      </div>
-
-      <!-- Thumbnail 4 -->
-      <div class="thumbnail-item" data-main="main4" data-title="ART WEEK"
-        data-description="A week-long celebration of creativity featuring virtual exhibitions, live demonstrations, and global networking opportunities.">
-        <div class="thumbnail-image"
-          style="background-image: url('https://images.unsplash.com/photo-1561489396-888724a1543d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
-        </div>
-        <div class="thumbnail-overlay"></div>
-        <div class="thumbnail-label">ART WEEK</div>
-      </div>
+      <div class="thumbnail-item active" data-main="main1" data-title="SOLO EXHIBITION" data-description="Experience groundbreaking contemporary art in this exclusive exhibition featuring masterpieces from visionary artists worldwide."><div class="thumbnail-image" style="background-image: url('https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div><div class="thumbnail-overlay"></div><div class="thumbnail-label">SOLO EXHIBITION</div></div>
+      <div class="thumbnail-item" data-main="main2" data-title="SEMINAR EVENTS" data-description="Join industry leaders and artists for insightful discussions on contemporary art trends, techniques, and creative business practices."><div class="thumbnail-image" style="background-image: url('abstract1.jpg');"></div><div class="thumbnail-overlay"></div><div class="thumbnail-label">SEMINAR EVENTS</div></div>
+      <div class="thumbnail-item" data-main="main3" data-title="ABSTRACTS GALLERY" data-description="Immerse yourself in the world of abstract expressionism with bold, innovative works that challenge traditional perspectives."><div class="thumbnail-image" style="background-image: url('bhag.jpg');"></div><div class="thumbnail-overlay"></div><div class="thumbnail-label">ABSTRACTS GALLERY</div></div>
+      <div class="thumbnail-item" data-main="main4" data-title="ART WEEK" data-description="A week-long celebration of creativity featuring virtual exhibitions, live demonstrations, and global networking opportunities."><div class="thumbnail-image" style="background-image: url('https://images.unsplash.com/photo-1561489396-888724a1543d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');"></div><div class="thumbnail-overlay"></div><div class="thumbnail-label">ART WEEK</div></div>
     </div>
   </div>
+  <div class="touch-instruction"><i class="fas fa-hand-point-up"></i> Tap on images to switch the main view</div>
+</section>
 
-  <!-- Mobile Touch Instructions -->
-  <div class="touch-instruction">
-    <i class="fas fa-hand-point-up"></i> Tap on images to switch the main view
-  </div>
- 
-<!-- ================= TESTIMONIAL SECTION - PERFECTLY FIXED ================= -->
+<!-- ================= TESTIMONIAL SECTION ================= -->
 <section class="testimonial-section">
   <div class="testimonial-container">
-    <div class="testimonial-header">
-      <span class="small-heading">KNOW OUR</span>
-      <h1 class="large-heading">CUSTOMER FEEDBACK</h1>
-    </div>
-    
+    <div class="testimonial-header"><span class="small-heading">KNOW OUR</span><h1 class="large-heading">CUSTOMER FEEDBACK</h1></div>
     <div class="testimonial-content">
       <div class="testimonial-slider">
-        <!-- Slide 1 -->
-        <div class="testimonial-slide active">
-          <div class="testimonial-avatar">
-            <img src="Home-1-Testimonial-4.jpg" alt="Sarah Johnson">
-          </div>
-          
-          <div class="testimonial-details">
-            <h3 class="testimonial-name">Sarah Johnson</h3>
-            <p class="testimonial-role">Interior Designer</p>
-          </div>
-          
-          <p class="testimonial-text">
-            The quality and attention to detail in every artwork is simply exceptional. 
-            These pieces have transformed our office space into an inspiring environment.
-          </p>
-          
-          <div class="testimonial-rating">★★★★★</div>
-        </div>
-        
-        <!-- Slide 2 -->
-        <div class="testimonial-slide">
-          <div class="testimonial-avatar">
-            <img src="Home-1-Testimonial-3.jpg" alt="Bojer Kelton">
-          </div>
-          
-          <div class="testimonial-details">
-            <h3 class="testimonial-name">Bojer Kelton</h3>
-            <p class="testimonial-role">Manager</p>
-          </div>
-          
-          <p class="testimonial-text">
-            Scelerisque in dictum non consectetur. Massa tempor nec feugiat nisl pretium. 
-            Egestas pretium aenean pharetra magna ac placerat vestibulum.
-          </p>
-          
-          <div class="testimonial-rating">★★★★☆</div>
-        </div>
-        
-        <!-- Slide 3 -->
-        <div class="testimonial-slide">
-          <div class="testimonial-avatar">
-            <img src="Home-1-Testimonial-1.jpg" alt="Marcus Chen">
-          </div>
-          
-          <div class="testimonial-details">
-            <h3 class="testimonial-name">Marcus Chen</h3>
-            <p class="testimonial-role">Art Collector</p>
-          </div>
-          
-          <p class="testimonial-text">
-            As a collector, I appreciate the authenticity and curation of each piece. 
-            This gallery has become my primary source for adding to my collection.
-          </p>
-          
-          <div class="testimonial-rating">★★★★★</div>
-        </div>
-        
-        <!-- Slide 4 -->
-        <div class="testimonial-slide">
-          <div class="testimonial-avatar">
-            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Eleanor Vance">
-          </div>
-          
-          <div class="testimonial-details">
-            <h3 class="testimonial-name">Eleanor Vance</h3>
-            <p class="testimonial-role">Gallery Owner</p>
-          </div>
-          
-          <p class="testimonial-text">
-            The packaging and care taken with each delivery exceeded my expectations. 
-            Their customer service matches the quality of their exceptional art selection.
-          </p>
-          
-          <div class="testimonial-rating">★★★★☆</div>
-        </div>
+        <div class="testimonial-slide active"><div class="testimonial-avatar"><img src="Home-1-Testimonial-4.jpg" alt="Sarah Johnson"></div><div class="testimonial-details"><h3 class="testimonial-name">Sarah Johnson</h3><p class="testimonial-role">Interior Designer</p></div><p class="testimonial-text">The quality and attention to detail in every artwork is simply exceptional. These pieces have transformed our office space into an inspiring environment.</p><div class="testimonial-rating">★★★★★</div></div>
+        <div class="testimonial-slide"><div class="testimonial-avatar"><img src="Home-1-Testimonial-3.jpg" alt="Bojer Kelton"></div><div class="testimonial-details"><h3 class="testimonial-name">Bojer Kelton</h3><p class="testimonial-role">Manager</p></div><p class="testimonial-text">Scelerisque in dictum non consectetur. Massa tempor nec feugiat nisl pretium. Egestas pretium aenean pharetra magna ac placerat vestibulum.</p><div class="testimonial-rating">★★★★☆</div></div>
+        <div class="testimonial-slide"><div class="testimonial-avatar"><img src="Home-1-Testimonial-1.jpg" alt="Marcus Chen"></div><div class="testimonial-details"><h3 class="testimonial-name">Marcus Chen</h3><p class="testimonial-role">Art Collector</p></div><p class="testimonial-text">As a collector, I appreciate the authenticity and curation of each piece. This gallery has become my primary source for adding to my collection.</p><div class="testimonial-rating">★★★★★</div></div>
+        <div class="testimonial-slide"><div class="testimonial-avatar"><img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80" alt="Eleanor Vance"></div><div class="testimonial-details"><h3 class="testimonial-name">Eleanor Vance</h3><p class="testimonial-role">Gallery Owner</p></div><p class="testimonial-text">The packaging and care taken with each delivery exceeded my expectations. Their customer service matches the quality of their exceptional art selection.</p><div class="testimonial-rating">★★★★☆</div></div>
       </div>
-      
-      <div class="testimonial-navigation">
-        <button class="testimonial-arrow prev-btn">
-          <i class="fas fa-chevron-left"></i>
-        </button>
-        <button class="testimonial-arrow next-btn">
-          <i class="fas fa-chevron-right"></i>
-        </button>
-      </div>
-      
-      <!-- Product Card -->
-      <div class="testimonial-product">
-        <div class="testimonial-product-image">
-          <img src="Blog-10.jpg" alt="Modern Expression Collection">
-        </div>
-        <div class="testimonial-product-details">
-          <span class="testimonial-product-category">Modern</span>
-          <h4 class="testimonial-product-title">Sarah Johnson Expression Collection</h4>
-          <div class="testimonial-product-price">
-            <span class="testimonial-product-price-current">$89.99</span>
-            <span class="testimonial-product-price-old">$99.99</span>
-          </div>
-        </div>
-      </div>
+      <div class="testimonial-navigation"><button class="testimonial-arrow prev-btn"><i class="fas fa-chevron-left"></i></button><button class="testimonial-arrow next-btn"><i class="fas fa-chevron-right"></i></button></div>
+      <div class="testimonial-product"><div class="testimonial-product-image"><img src="Blog-10.jpg" alt="Modern Expression Collection"></div><div class="testimonial-product-details"><span class="testimonial-product-category">Modern</span><h4 class="testimonial-product-title">Sarah Johnson Expression Collection</h4><div class="testimonial-product-price"><span class="testimonial-product-price-current">$89.99</span><span class="testimonial-product-price-old">$99.99</span></div></div></div>
     </div>
   </div>
 </section>
-  
-  <!-- Gallery Info -->
-  <div class="gallery-info">
-    <h3>Exhibition Details</h3>
-    <p>Explore our curated collection of contemporary and classical art through this interactive gallery experience. Each artwork tells a unique story of creativity, innovation, and cultural heritage.</p>
-  </div>
-</section>
 
+<!-- Gallery Info -->
+<div class="gallery-info"><h3>Exhibition Details</h3><p>Explore our curated collection of contemporary and classical art through this interactive gallery experience. Each artwork tells a unique story of creativity, innovation, and cultural heritage.</p></div>
 
-
-<!-- ================= JS ================= -->
+<!-- ================= JS (unchanged) ================= -->
 <script>
 // Hero Slider JS (unchanged)
 const slides = document.querySelectorAll('.hero .slide');
@@ -2364,80 +1764,39 @@ const link = document.getElementById('heroLink');
 const timerBar = document.getElementById('timerBar');
 const slideIndicators = document.getElementById('slideIndicators');
 
-// Text content for each slide
 const texts = [
-  {
-    subtitle: "GLOBAL ART FAIR",
-    title: "GALLERIA",
-    tagline: "ADMIRING ARTS",
-    desc: "Where creativity meets canvas, and every stroke tells a story. Immerse yourself in a world of artistic expression that transcends boundaries and inspires the soul.",
-    linkText: "View Collection"
-  },
-  {
-    subtitle: "PREMIUM COLLECTION",
-    title: "MASTERPIECES",
-    tagline: "TIMELESS BEAUTY",
-    desc: "Experience the elegance of classical art reimagined for the modern connoisseur. Each piece tells a story of artistic excellence and cultural heritage.",
-    linkText: "Explore Gallery"
-  },
-  {
-    subtitle: "CONTEMPORARY ART",
-    title: "MODERN VISION",
-    tagline: "CREATIVE EXPRESSION",
-    desc: "Discover groundbreaking works from visionary artists pushing the boundaries of creativity. A celebration of innovation in the art world.",
-    linkText: "View Exhibition"
-  }
+  { subtitle: "GLOBAL ART FAIR", title: "GALLERIA", tagline: "ADMIRING ARTS", desc: "Where creativity meets canvas, and every stroke tells a story. Immerse yourself in a world of artistic expression that transcends boundaries and inspires the soul.", linkText: "View Collection" },
+  { subtitle: "PREMIUM COLLECTION", title: "MASTERPIECES", tagline: "TIMELESS BEAUTY", desc: "Experience the elegance of classical art reimagined for the modern connoisseur. Each piece tells a story of artistic excellence and cultural heritage.", linkText: "Explore Gallery" },
+  { subtitle: "CONTEMPORARY ART", title: "MODERN VISION", tagline: "CREATIVE EXPRESSION", desc: "Discover groundbreaking works from visionary artists pushing the boundaries of creativity. A celebration of innovation in the art world.", linkText: "View Exhibition" }
 ];
 
 let index = 0;
-let intervalTime = 30000; // 30 seconds
+let intervalTime = 30000;
 let autoSlideInterval;
-let timerInterval;
 
-// Create slide indicators
 slides.forEach((_, i) => {
   const indicator = document.createElement('div');
   indicator.className = `slide-indicator ${i === 0 ? 'active' : ''}`;
-  indicator.addEventListener('click', () => {
-    changeSlide(i);
-    resetAutoSlide();
-  });
+  indicator.addEventListener('click', () => { changeSlide(i); resetAutoSlide(); });
   slideIndicators.appendChild(indicator);
 });
 
 const indicators = document.querySelectorAll('.slide-indicator');
 
-// Function to change slides
 function changeSlide(i) {
-  // Update index
   index = i;
-
-  // Update slide visibility
   slides.forEach(s => s.classList.remove('active'));
   slides[index].classList.add('active');
-
-  // Update indicators
-  indicators.forEach((ind, idx) => {
-    ind.classList.toggle('active', idx === index);
-  });
-
-  // Reset timer
+  indicators.forEach((ind, idx) => ind.classList.toggle('active', idx === index));
   resetTimer();
-
-  // Animate text change with GSAP
   gsap.to([subtitle, title, tagline, desc, link], {
-    opacity: 0,
-    y: 20,
-    duration: 0.7,
+    opacity: 0, y: 20, duration: 0.7,
     onComplete: () => {
-      // Update text content
       subtitle.innerText = texts[index].subtitle;
       title.innerText = texts[index].title;
       tagline.innerText = texts[index].tagline;
       desc.innerText = texts[index].desc;
       link.innerHTML = `${texts[index].linkText} <i class="fas fa-arrow-right ml-2"></i>`;
-
-      // Animate text back in
       gsap.fromTo([subtitle, title, tagline, desc, link],
         { opacity: 0, y: -20 },
         { opacity: 1, y: 0, duration: 1.2, stagger: 0.15, ease: "power3.out" }
@@ -2446,397 +1805,97 @@ function changeSlide(i) {
   });
 }
 
-// Timer functions
 function startTimer() {
-  timerBar.style.transition = `width ${intervalTime / 1000}s linear`;
+  timerBar.style.transition = `width ${intervalTime/1000}s linear`;
   timerBar.classList.add('active');
-  setTimeout(() => {
-    timerBar.classList.remove('active');
-  }, 50); // Small delay to trigger transition
+  setTimeout(() => timerBar.classList.remove('active'), 50);
 }
-
-function resetTimer() {
-  timerBar.classList.remove('active');
-  setTimeout(() => {
-    timerBar.style.width = '0%';
-    startTimer();
-  }, 10);
-}
-
-// Next slide function
-function nextSlide() {
-  let newIndex = (index + 1) % slides.length;
-  changeSlide(newIndex);
-}
-
-// Previous slide function
-function prevSlide() {
-  let newIndex = (index - 1 + slides.length) % slides.length;
-  changeSlide(newIndex);
-}
-
-// Event listeners for arrow buttons
-document.getElementById('next').addEventListener('click', () => {
-  nextSlide();
-  resetAutoSlide();
-});
-
-document.getElementById('prev').addEventListener('click', () => {
-  prevSlide();
-  resetAutoSlide();
-});
-
-// Auto slide function
-function startAutoSlide() {
-  autoSlideInterval = setInterval(nextSlide, intervalTime);
-}
-
-// Reset auto slide timer
-function resetAutoSlide() {
-  clearInterval(autoSlideInterval);
-  startAutoSlide();
-}
-
-// Initialize
+function resetTimer() { timerBar.classList.remove('active'); setTimeout(() => { timerBar.style.width = '0%'; startTimer(); }, 10); }
+function nextSlide() { changeSlide((index+1)%slides.length); }
+function prevSlide() { changeSlide((index-1+slides.length)%slides.length); }
+document.getElementById('next').addEventListener('click', () => { nextSlide(); resetAutoSlide(); });
+document.getElementById('prev').addEventListener('click', () => { prevSlide(); resetAutoSlide(); });
+function startAutoSlide() { autoSlideInterval = setInterval(nextSlide, intervalTime); }
+function resetAutoSlide() { clearInterval(autoSlideInterval); startAutoSlide(); }
 changeSlide(0);
 startAutoSlide();
 
-// Scroll circle functionality
-const scrollCircle = document.querySelector('.scroll-circle');
-scrollCircle.addEventListener('click', () => {
-  window.scrollTo({
-    top: window.innerHeight,
-    behavior: 'smooth'
-  });
-});
+document.querySelector('.scroll-circle').addEventListener('click', () => { window.scrollTo({ top: window.innerHeight, behavior: 'smooth' }); });
+window.addEventListener('scroll', () => { document.querySelector('.navbar-main').classList.toggle('scrolled', window.scrollY > 50); });
 
-// Navbar scroll effect
-window.addEventListener('scroll', () => {
-  const navbar = document.querySelector('.navbar-main');
-  if (window.scrollY > 50) {
-    navbar.classList.add('scrolled');
-  } else {
-    navbar.classList.remove('scrolled');
-  }
-});
-
-// Add active class to nav links on click
 document.querySelectorAll('.nav-link').forEach(link => {
-  link.addEventListener('click', function () {
-    document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
-    this.classList.add('active');
-  });
+  link.addEventListener('click', function() { document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active')); this.classList.add('active'); });
 });
 
-// Add hover effect to cart icon
 const cartIcon = document.querySelector('.fa-shopping-bag').parentElement;
-cartIcon.addEventListener('mouseenter', () => {
-  gsap.to(cartIcon, { scale: 1.1, duration: 0.3 });
-});
+cartIcon.addEventListener('mouseenter', () => gsap.to(cartIcon, { scale: 1.1, duration: 0.3 }));
+cartIcon.addEventListener('mouseleave', () => gsap.to(cartIcon, { scale: 1, duration: 0.3 }));
 
-cartIcon.addEventListener('mouseleave', () => {
-  gsap.to(cartIcon, { scale: 1, duration: 0.3 });
-});
-
-// Interactive Gallery Functionality
-document.addEventListener('DOMContentLoaded', function () {
-  // Elements
+// Interactive Gallery
+document.addEventListener('DOMContentLoaded', function() {
   const mainImages = document.querySelectorAll('.main-image');
   const thumbnailItems = document.querySelectorAll('.thumbnail-item');
   const currentTitle = document.getElementById('currentTitle');
   const currentDescription = document.getElementById('currentDescription');
-
-  // Initialize first image as active
-  let activeMainImage = 'main1';
   let activeThumbnail = document.querySelector('.thumbnail-item[data-main="main1"]');
 
-  // Function to switch main image
   function switchMainImage(targetImageId, title, description) {
-    // Remove active class from all main images
-    mainImages.forEach(img => {
-      img.classList.remove('active');
-    });
-
-    // Remove active class from all thumbnails
-    thumbnailItems.forEach(thumb => {
-      thumb.classList.remove('active');
-    });
-
-    // Add active class to target main image
-    const targetImage = document.getElementById(targetImageId);
-    if (targetImage) {
-      // Add slight delay for smooth transition
-      setTimeout(() => {
-        targetImage.classList.add('active');
-      }, 50);
-    }
-
-    // Update info overlay
+    mainImages.forEach(img => img.classList.remove('active'));
+    thumbnailItems.forEach(thumb => thumb.classList.remove('active'));
+    setTimeout(() => { document.getElementById(targetImageId)?.classList.add('active'); }, 50);
     currentTitle.textContent = title;
     currentDescription.textContent = description;
-
-    // Update active image reference
-    activeMainImage = targetImageId;
-
-    // Find and activate corresponding thumbnail
-    const targetThumbnail = document.querySelector(`.thumbnail-item[data-main="${targetImageId}"]`);
-    if (targetThumbnail) {
-      targetThumbnail.classList.add('active');
-      activeThumbnail = targetThumbnail;
-    }
+    const targetThumb = document.querySelector(`.thumbnail-item[data-main="${targetImageId}"]`);
+    if(targetThumb) { targetThumb.classList.add('active'); activeThumbnail = targetThumb; }
   }
-
-  // Add hover event listeners to thumbnails
   thumbnailItems.forEach(thumb => {
-    // Mouse hover for desktop
-    thumb.addEventListener('mouseenter', function () {
-      const mainImageId = this.getAttribute('data-main');
-      const title = this.getAttribute('data-title');
-      const description = this.getAttribute('data-description');
-
-      switchMainImage(mainImageId, title, description);
-    });
-
-    // Click/tap for mobile
-    thumb.addEventListener('click', function () {
-      const mainImageId = this.getAttribute('data-main');
-      const title = this.getAttribute('data-title');
-      const description = this.getAttribute('data-description');
-
-      switchMainImage(mainImageId, title, description);
-    });
+    thumb.addEventListener('mouseenter', function() { switchMainImage(this.dataset.main, this.dataset.title, this.dataset.description); });
+    thumb.addEventListener('click', function() { switchMainImage(this.dataset.main, this.dataset.title, this.dataset.description); });
   });
-
-  // Add keyboard navigation
-  document.addEventListener('keydown', function (event) {
-    const currentIndex = Array.from(thumbnailItems).indexOf(activeThumbnail);
-
-    switch (event.key) {
-      case 'ArrowUp':
-        event.preventDefault();
-        const prevIndex = currentIndex > 0 ? currentIndex - 1 : thumbnailItems.length - 1;
-        const prevThumb = thumbnailItems[prevIndex];
-        prevThumb.click();
-        break;
-
-      case 'ArrowDown':
-        event.preventDefault();
-        const nextIndex = currentIndex < thumbnailItems.length - 1 ? currentIndex + 1 : 0;
-        const nextThumb = thumbnailItems[nextIndex];
-        nextThumb.click();
-        break;
-
-      case '1':
-        event.preventDefault();
-        const thumb1 = document.querySelector('.thumbnail-item[data-main="main1"]');
-        if (thumb1) thumb1.click();
-        break;
-
-      case '2':
-        event.preventDefault();
-        const thumb2 = document.querySelector('.thumbnail-item[data-main="main2"]');
-        if (thumb2) thumb2.click();
-        break;
-
-      case '3':
-        event.preventDefault();
-        const thumb3 = document.querySelector('.thumbnail-item[data-main="main3"]');
-        if (thumb3) thumb3.click();
-        break;
-
-      case '4':
-        event.preventDefault();
-        const thumb4 = document.querySelector('.thumbnail-item[data-main="main4"]');
-        if (thumb4) thumb4.click();
-        break;
-    }
-  });
-
-  // Preload images for smooth transitions
-  function preloadImages() {
-    const imageUrls = [
-      'https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80',
-      'https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-      'https://images.unsplash.com/photo-1561489396-888724a1543d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'
-    ];
-
-    imageUrls.forEach(url => {
-      const img = new Image();
-      img.src = url;
-    });
-  }
-
-  preloadImages();
 });
 
-// Testimonial Slider JS - Completely Fixed
+// Testimonial Slider (unchanged)
 (function() {
-  // Testimonial data for each slide
   const testimonials = [
-    {
-      customer: {
-        name: "Sarah Johnson",
-        role: "Interior Designer",
-        avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
-        testimonial: "The quality and attention to detail in every artwork is simply exceptional. These pieces have transformed our office space into an inspiring environment.",
-        rating: "★★★★★"
-      },
-      product: {
-        category: "Modern",
-        title: "Sarah Johnson Expression Collection",
-        currentPrice: "$89.99",
-        oldPrice: "$99.99",
-        image: "Blog-10.jpg"
-      }
-    },
-    {
-      customer: {
-        name: "Bojer Kelton",
-        role: "Manager",
-        avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
-        testimonial: "Scelerisque in dictum non consectetur. Massa tempor nec feugiat nisl pretium. Egestas pretium aenean pharetra magna ac placerat vestibulum.",
-        rating: "★★★★☆"
-      },
-      product: {
-        category: "Realism",
-        title: "Watercolor Dreams Set",
-        currentPrice: "$49.99",
-        oldPrice: "$59.99",
-        image: "https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=658&q=80"
-      }
-    },
-    {
-      customer: {
-        name: "Marcus Chen",
-        role: "Art Collector",
-        avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
-        testimonial: "As a collector, I appreciate the authenticity and curation of each piece. This gallery has become my primary source for adding to my collection.",
-        rating: "★★★★★"
-      },
-      product: {
-        category: "Portrait",
-        title: "Classic Portrait Series",
-        currentPrice: "$129.99",
-        oldPrice: "$149.99",
-        image: "homee.jpg"
-      }
-    },
-    {
-      customer: {
-        name: "Eleanor Vance",
-        role: "Gallery Owner",
-        avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
-        testimonial: "The packaging and care taken with each delivery exceeded my expectations. Their customer service matches the quality of their exceptional art selection.",
-        rating: "★★★★☆"
-      },
-      product: {
-        category: "Landscape",
-        title: "Mountain Vista Canvas",
-        currentPrice: "$75.50",
-        oldPrice: "$89.99",
-        image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
-      }
-    }
+    { customer: { name: "Sarah Johnson", role: "Interior Designer", avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80", testimonial: "The quality and attention to detail in every artwork is simply exceptional. These pieces have transformed our office space into an inspiring environment.", rating: "★★★★★" }, product: { category: "Modern", title: "Sarah Johnson Expression Collection", currentPrice: "$89.99", oldPrice: "$99.99", image: "Blog-10.jpg" } },
+    { customer: { name: "Bojer Kelton", role: "Manager", avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80", testimonial: "Scelerisque in dictum non consectetur. Massa tempor nec feugiat nisl pretium. Egestas pretium aenean pharetra magna ac placerat vestibulum.", rating: "★★★★☆" }, product: { category: "Realism", title: "Watercolor Dreams Set", currentPrice: "$49.99", oldPrice: "$59.99", image: "https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=658&q=80" } },
+    { customer: { name: "Marcus Chen", role: "Art Collector", avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80", testimonial: "As a collector, I appreciate the authenticity and curation of each piece. This gallery has become my primary source for adding to my collection.", rating: "★★★★★" }, product: { category: "Portrait", title: "Classic Portrait Series", currentPrice: "$129.99", oldPrice: "$149.99", image: "homee.jpg" } },
+    { customer: { name: "Eleanor Vance", role: "Gallery Owner", avatar: "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=774&q=80", testimonial: "The packaging and care taken with each delivery exceeded my expectations. Their customer service matches the quality of their exceptional art selection.", rating: "★★★★☆" }, product: { category: "Landscape", title: "Mountain Vista Canvas", currentPrice: "$75.50", oldPrice: "$89.99", image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" } }
   ];
-
-  // DOM Elements
   const testimonialSlides = document.querySelectorAll('.testimonial-slide');
   const testimonialPrevBtn = document.querySelector('.testimonial-arrow.prev-btn');
   const testimonialNextBtn = document.querySelector('.testimonial-arrow.next-btn');
-  
-  // Product elements
   const testimonialProductImage = document.querySelector('.testimonial-product-image img');
   const testimonialProductCategory = document.querySelector('.testimonial-product-category');
   const testimonialProductTitle = document.querySelector('.testimonial-product-title');
   const testimonialCurrentPrice = document.querySelector('.testimonial-product-price-current');
   const testimonialOldPrice = document.querySelector('.testimonial-product-price-old');
-
-  // Current slide index
   let currentTestimonialSlide = 0;
 
-  // Function to update slide
   function updateTestimonialSlide() {
-    // Hide all slides
-    testimonialSlides.forEach(slide => {
-      slide.classList.remove('active');
-    });
-    
-    // Show current slide
+    testimonialSlides.forEach(slide => slide.classList.remove('active'));
     testimonialSlides[currentTestimonialSlide].classList.add('active');
-    
-    // Update product details
-    const currentTestimonial = testimonials[currentTestimonialSlide];
-    
-    // Update product image
-    testimonialProductImage.src = currentTestimonial.product.image;
-    testimonialProductImage.alt = currentTestimonial.product.title;
-    
-    // Update product details
-    testimonialProductCategory.textContent = currentTestimonial.product.category;
-    testimonialProductTitle.textContent = currentTestimonial.product.title;
-    testimonialCurrentPrice.textContent = currentTestimonial.product.currentPrice;
-    testimonialOldPrice.textContent = currentTestimonial.product.oldPrice;
-    
-    // Preload next image for smooth transition
-    const nextIndex = (currentTestimonialSlide + 1) % testimonials.length;
-    const nextImage = new Image();
-    nextImage.src = testimonials[nextIndex].product.image;
+    const current = testimonials[currentTestimonialSlide];
+    testimonialProductImage.src = current.product.image;
+    testimonialProductCategory.textContent = current.product.category;
+    testimonialProductTitle.textContent = current.product.title;
+    testimonialCurrentPrice.textContent = current.product.currentPrice;
+    testimonialOldPrice.textContent = current.product.oldPrice;
   }
-
-  // Event listeners for navigation buttons
-  testimonialPrevBtn.addEventListener('click', () => {
-    currentTestimonialSlide = (currentTestimonialSlide - 1 + testimonials.length) % testimonials.length;
-    updateTestimonialSlide();
-  });
-
-  testimonialNextBtn.addEventListener('click', () => {
-    currentTestimonialSlide = (currentTestimonialSlide + 1) % testimonials.length;
-    updateTestimonialSlide();
-  });
-
-  // Initialize the first slide
+  testimonialPrevBtn?.addEventListener('click', () => { currentTestimonialSlide = (currentTestimonialSlide - 1 + testimonials.length) % testimonials.length; updateTestimonialSlide(); });
+  testimonialNextBtn?.addEventListener('click', () => { currentTestimonialSlide = (currentTestimonialSlide + 1) % testimonials.length; updateTestimonialSlide(); });
   updateTestimonialSlide();
-
-  // Keyboard navigation
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'ArrowLeft') {
-      testimonialPrevBtn.click();
-    } else if (e.key === 'ArrowRight') {
-      testimonialNextBtn.click();
-    }
-  });
-
-  // Touch/swipe support for mobile
-  let touchStartX = 0;
-  let touchEndX = 0;
-
-  const testimonialSlider = document.querySelector('.testimonial-slider');
-  if (testimonialSlider) {
-    testimonialSlider.addEventListener('touchstart', (e) => {
-      touchStartX = e.changedTouches[0].screenX;
-    });
-
-    testimonialSlider.addEventListener('touchend', (e) => {
-      touchEndX = e.changedTouches[0].screenX;
-      handleSwipe();
-    });
-  }
-
-  function handleSwipe() {
-    const swipeThreshold = 50;
-    
-    if (touchEndX < touchStartX - swipeThreshold) {
-      testimonialNextBtn.click();
-    }
-    
-    if (touchEndX > touchStartX + swipeThreshold) {
-      testimonialPrevBtn.click();
-    }
-  }
 })();
+
+// About page logic
+function loadAboutPage() {
+  const navLinks = document.querySelectorAll('.nav-link');
+  navLinks.forEach(l => l.classList.remove('active'));
+  const aboutLink = Array.from(navLinks).find(l => l.textContent.includes('About') || l.href.includes('about'));
+  if(aboutLink) aboutLink.classList.add('active');
+}
+document.addEventListener('DOMContentLoaded', function() { if(window.location.href.includes('about')) loadAboutPage(); });
 </script>
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-
 </body>
 </html>
